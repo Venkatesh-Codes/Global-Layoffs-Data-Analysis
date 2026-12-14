@@ -47,9 +47,13 @@ The dataset contains the following columns:
 Global-Layoffs-Data-Analysis/
 │
 ├── README.md
-├── layoffs.csv
-├── Data Cleaning.sql
-└── Exploratory Data Analysis.sql
+│
+├── Data/
+│   └── layoffs.csv
+│
+└── SQL/
+    ├── Data Cleaning.sql
+    └── Exploratory Data Analysis.sql
 ```
 
 ## 1. Data Cleaning
